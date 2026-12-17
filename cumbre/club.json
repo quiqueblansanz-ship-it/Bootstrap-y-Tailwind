@@ -1,0 +1,43 @@
+{
+  "nombre": "Cumbre",
+  "slogan": "Caminar juntos, llegar más lejos",
+  "logo": "https://placehold.co/120x120/2f6f4e/ffffff?text=C",
+  "tarjetas": [
+    {
+      "titulo": "Ruta del Hayedo",
+      "descripcion": "Paseo circular de unas 3 horas por un bosque de hayas. Ideal para empezar y para ir en familia.",
+      "imagen": "https://picsum.photos/seed/hayedo/600/400",
+      "etiqueta": "Fácil"
+    },
+    {
+      "titulo": "Cascadas del Río Frío",
+      "descripcion": "Sendero junto al río con tres saltos de agua y zonas de baño. Pocos desniveles y mucha sombra.",
+      "imagen": "https://picsum.photos/seed/cascadas/600/400",
+      "etiqueta": "Fácil"
+    },
+    {
+      "titulo": "Mirador de la Peña Alta",
+      "descripcion": "Subida moderada con vistas panorámicas del valle. Salida temprano para evitar el calor.",
+      "imagen": "https://picsum.photos/seed/mirador/600/400",
+      "etiqueta": "Media"
+    },
+    {
+      "titulo": "Travesía de los Tres Lagos",
+      "descripcion": "Jornada completa por lagos de origen glaciar. Se recomienda llevar comida y calzado de montaña.",
+      "imagen": "https://picsum.photos/seed/lagos/600/400",
+      "etiqueta": "Media"
+    },
+    {
+      "titulo": "Ascensión al Pico Nevado",
+      "descripcion": "Ruta exigente con 1.200 m de desnivel positivo y tramo de pedrera. Requiere buena forma física.",
+      "imagen": "https://picsum.photos/seed/nevado/600/400",
+      "etiqueta": "Difícil"
+    },
+    {
+      "titulo": "Cresta del Águila",
+      "descripcion": "Recorrido de alta montaña con pasos aéreos. Solo para socios con experiencia previa.",
+      "imagen": "https://picsum.photos/seed/aguila/600/400",
+      "etiqueta": "Difícil"
+    }
+  ]
+}
